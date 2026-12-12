@@ -1,0 +1,11 @@
+{
+  "name": "specialme",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "seed:admin": "node --env-file=.env scripts/seed-admin.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
